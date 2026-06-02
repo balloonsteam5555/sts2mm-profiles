@@ -1,0 +1,141 @@
+{
+  "name": "hamborger",
+  "game_version": null,
+  "created_by": "balloonsteam5555",
+  "mods": [
+    {
+      "name": "vortex.deployment.slaythespire2-mod",
+      "version": "0.0.0",
+      "source": null,
+      "hash": "f2b3caa62b24a165693a0fe538e170c7082e951eb3934f820ae3216717e34276",
+      "files": [
+        "vortex.deployment.slaythespire2-mod.json"
+      ],
+      "folder_name": "vortex.deployment.slaythespire2-mod",
+      "enabled": true,
+      "bundle_url": "https://github.com/balloonsteam5555/sts2mm-profiles/releases/download/bundles/vortex_deployment_slaythespire2-mod_v0.0.0_04909ba7.zip",
+      "bundle_sha256": "04909ba7d93003aed6c1b1ef1df242595808c944ae574e6585a8ed7efcf2beb1"
+    },
+    {
+      "name": "BaseLib",
+      "version": "v3.1.8",
+      "source": null,
+      "hash": "047b5088c81ffed28c54b5d5088150c73c36bac471505aaf6df7d976a27deaf3",
+      "files": [
+        "BaseLib\\BaseLib.dll",
+        "BaseLib\\BaseLib.json",
+        "BaseLib\\BaseLib.pck",
+        "BaseLib\\__folder_managed_by_vortex"
+      ],
+      "folder_name": "BaseLib",
+      "mod_id": "BaseLib",
+      "enabled": true,
+      "bundle_url": "https://github.com/balloonsteam5555/sts2mm-profiles/releases/download/bundles/BaseLib_v3.1.8_1dda6d0e.zip",
+      "bundle_sha256": "1dda6d0e9a89f85cb23ad2401ce59ee5382888651ff828d73da163673803addd"
+    },
+    {
+      "name": "BetterSaves",
+      "version": "0.4.2",
+      "source": null,
+      "hash": "dcb3cd03e7fab3fbce80bb2cc194bb313249b21e1b2315c66c262ec9f6bdc31e",
+      "files": [
+        "BetterSaves\\BetterSaves.dll",
+        "BetterSaves\\BetterSaves.json",
+        "BetterSaves\\BetterSaves.pck",
+        "BetterSaves\\__folder_managed_by_vortex"
+      ],
+      "folder_name": "BetterSaves",
+      "mod_id": "BetterSaves",
+      "enabled": true,
+      "bundle_url": "https://github.com/balloonsteam5555/sts2mm-profiles/releases/download/bundles/BetterSaves_v0.4.2_5c1a93eb.zip",
+      "bundle_sha256": "5c1a93ebf0027b7984a1a892cd216608b69305ec7abf0dce57866a7e6cf32174"
+    },
+    {
+      "name": "Manosaba",
+      "version": "v1.6.4",
+      "source": null,
+      "hash": "a457e674019ab8638a37d62603eb11954a1005d7cd78071ea25b6059d49529b5",
+      "files": [
+        "Manosaba\\Manosaba.dll",
+        "Manosaba\\Manosaba.json",
+        "Manosaba\\Manosaba.pck",
+        "Manosaba\\__folder_managed_by_vortex"
+      ],
+      "folder_name": "Manosaba",
+      "mod_id": "Manosaba",
+      "enabled": true,
+      "bundle_url": "https://github.com/balloonsteam5555/sts2mm-profiles/releases/download/bundles/Manosaba_v1.6.4_1b323f01.zip",
+      "bundle_sha256": "1b323f01628322ef3aea756e6713e9d4ade151c1cdebcf519f0993d7a5cf21cc"
+    },
+    {
+      "name": "皮皮配置: ModConfig",
+      "version": "0.2.3",
+      "source": null,
+      "hash": "8447e852546eb29bd058d9c49c1def0ef09f312d3e7073c7c7cb1586a5edbf8f",
+      "files": [
+        "ModConfig\\ModConfig.dll",
+        "ModConfig\\ModConfig.json",
+        "ModConfig\\ModConfig.pck",
+        "ModConfig\\__folder_managed_by_vortex"
+      ],
+      "folder_name": "ModConfig",
+      "mod_id": "ModConfig",
+      "enabled": true,
+      "bundle_url": "https://github.com/balloonsteam5555/sts2mm-profiles/releases/download/bundles/__ModConfig_v0.2.3_ac5877e2.zip",
+      "bundle_sha256": "ac5877e239a7e70e29adc74916ed80d1aeb97a3f80b5ebb84f26d258f4108d2a"
+    },
+    {
+      "name": "MoreCardRewards",
+      "version": "v1.5.0",
+      "source": null,
+      "hash": "1ef02be22d45210309898a73e6d6a134c748579eb38cf8db4f88af1d6edbd30f",
+      "files": [
+        "MoreCardRewards\\MoreCardRewards.dll",
+        "MoreCardRewards\\MoreCardRewards.json",
+        "MoreCardRewards\\MoreCardRewards.pck",
+        "MoreCardRewards\\__folder_managed_by_vortex"
+      ],
+      "folder_name": "MoreCardRewards",
+      "mod_id": "MoreCardRewards",
+      "enabled": true,
+      "bundle_url": "https://github.com/balloonsteam5555/sts2mm-profiles/releases/download/bundles/MoreCardRewards_v1.5.0_c0a003a3.zip",
+      "bundle_sha256": "c0a003a3346563c7e037a52d10a76a90745b1f02d7453846482944f45330449c"
+    },
+    {
+      "name": "Relic Reward Choice",
+      "version": "1.7.0",
+      "source": null,
+      "hash": "ad3e3cf7d684a8886e94a3ffcf12cf8774256f8245ca9fe8cf827eab2f964813",
+      "files": [
+        "RelicRewardChoice\\RelicRewardChoice.dll",
+        "RelicRewardChoice\\RelicRewardChoice.json",
+        "RelicRewardChoice\\RelicRewardChoice.pdb",
+        "RelicRewardChoice\\__folder_managed_by_vortex"
+      ],
+      "folder_name": "RelicRewardChoice",
+      "mod_id": "RelicRewardChoice",
+      "enabled": true,
+      "bundle_url": "https://github.com/balloonsteam5555/sts2mm-profiles/releases/download/bundles/Relic_Reward_Choice_v1.7.0_66df0088.zip",
+      "bundle_sha256": "66df00880d46ee6ad9e018ee58cc3bd62949a131f6810981ba5fa858087a0ac2"
+    },
+    {
+      "name": "SimpleMap2地图简化",
+      "version": "0.1.2",
+      "source": null,
+      "hash": "948aa5773429463a262201ee1a99d9b23baab90e5464c0435f7a8cb51218b16a",
+      "files": [
+        "SimpleMap2\\SimpleMap2.dll",
+        "SimpleMap2\\SimpleMap2.json",
+        "SimpleMap2\\__folder_managed_by_vortex"
+      ],
+      "folder_name": "SimpleMap2",
+      "mod_id": "SimpleMap2",
+      "enabled": true,
+      "bundle_url": "https://github.com/balloonsteam5555/sts2mm-profiles/releases/download/bundles/SimpleMap2._v0.1.2_7eaa6e3b.zip",
+      "bundle_sha256": "7eaa6e3ba6722311ab0d3c10300b425eadb26cdc9122c4c3aca90fbd4be333ce"
+    }
+  ],
+  "created_at": "2026-06-02T13:44:44.161990900Z",
+  "updated_at": "2026-06-02T13:44:44.208294600Z",
+  "public": false
+}
